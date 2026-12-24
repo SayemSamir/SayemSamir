@@ -1,0 +1,113 @@
+{
+  "username": "SayemSamir",
+  "name": "Sayem",
+  "role": "Full stack developer",
+  "location": "Chattogram, Bangladesh",
+  "about": [
+    {
+      "message": "Building SafeBangla and practical web experiences",
+      "date": "today"
+    },
+    {
+      "message": "Learning Python, data structures and machine learning foundations",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped an open-source Quran web library",
+      "date": "last month"
+    },
+    {
+      "message": "Started my software development journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "React",
+    "Node.js",
+    "Express",
+    "Tailwind CSS",
+    "Firebase",
+    "MongoDB",
+    "MySQL",
+    "Git",
+    "GitHub",
+    "Vite",
+    "Leaflet",
+    "Kotlin",
+    "Flutter"
+  ],
+  "projects": [
+    {
+      "name": "SafeBangla",
+      "url": "https://github.com/SayemSamir/SafeBangla",
+      "description": "An AI-assisted emergency response platform with SOS reporting, GIS mapping and rescue coordination.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "GIS",
+        "AI"
+      ]
+    },
+    {
+      "name": "holy-quran-library",
+      "url": "https://github.com/SayemSamir/holy-quran-library",
+      "description": "A multilingual Quran web library with translations, recitation audio and reading tools.",
+      "language": "JavaScript",
+      "tags": [
+        "Quran",
+        "REST API",
+        "Web"
+      ]
+    },
+    {
+      "name": "developer-portfolio",
+      "url": "https://github.com/SayemSamir/developer-portfolio",
+      "description": "A personal developer portfolio showcasing projects, skills and professional profile.",
+      "language": "HTML",
+      "tags": [
+        "Portfolio",
+        "Frontend",
+        "Web"
+      ]
+    },
+    {
+      "name": "Noorul-Quran",
+      "url": "https://github.com/SayemSamir/Noorul-Quran",
+      "description": "A Quran-focused app project with accessible reading and recitation features.",
+      "language": "Dart",
+      "tags": [
+        "Flutter",
+        "Quran",
+        "Mobile"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/sayem_tawheed",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/SayemSamir",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/gazi-sayem-uddin-samir",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:sayemuddinsamir00@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "accent": "red",
+  "photo": "github-avatar",
+  "extraMarkdown": "\n---\n\n## 👋 About Me\n\nI'm a Computer Science student at **BGC Trust University Bangladesh** with a growing interest in Artificial Intelligence, Machine Learning, Data Science, and Software Development. I enjoy learning by building practical projects and exploring how technology can solve real-world problems.\n\n- 🎓 Computer Science student at BGC Trust University Bangladesh\n- 🤖 Interested in Artificial Intelligence & Machine Learning\n- 📊 Exploring Data Science & Data Analysis\n- 🔬 Interested in AI/ML research and research papers\n- 🐍 Working with Python for projects and automation\n- 💻 Practicing C/C++ and Java\n- 🌐 Learning modern web and full-stack development\n- 🧠 Practicing Data Structures & Algorithms\n- 🏆 Exploring Kaggle competitions\n- 🤝 Open to collaboration, research and open-source opportunities\n\n## 🧭 My Learning Journey\n\n| Area | Currently Exploring |\n|---|---|\n| Programming | C/C++, Java, Python, JavaScript |\n| Web Development | HTML, CSS, JavaScript, React, Node.js |\n| AI & ML | Machine Learning, Computer Vision, Scikit-learn |\n| Data Science | NumPy, Pandas, Data Analysis |\n| Problem Solving | Data Structures & Algorithms |\n| Research | AI/ML research and paper reading |\n| DevOps | Git, GitHub, Docker, CI/CD |\n\n## 🏆 Competitive Programming\n\n| Platform | Profile |\n|---|---|\n| Codeforces | [sayem197](https://codeforces.com/profile/sayem197) |\n| LeetCode | [sayem197](https://leetcode.com/u/sayem197/) |\n| HackerRank | [sayemuddinsamir1](https://www.hackerrank.com/sayemuddinsamir1) |\n| AtCoder | [sayem197](https://atcoder.jp/users/sayem197) |\n\n## 🚀 Currently Learning\n\n- Machine Learning and Artificial Intelligence\n- Data Science and Python for Data Analysis\n- React and full-stack development\n- Data Structures & Algorithms\n- Docker, cloud computing and CI/CD\n- AI/ML research fundamentals\n\n## 🛠️ Technology Interests\n\n**Programming:** Python, C, C++, Java, JavaScript, TypeScript\n\n**Web:** HTML, CSS, React, Node.js, Express, Tailwind CSS\n\n**AI / Data:** NumPy, Pandas, Scikit-learn, OpenCV, Computer Vision\n\n**Tools:** Git, GitHub, VS Code, Linux, Docker, Figma, Kaggle, Google Colab, Jupyter\n\n## 🚀 Other Featured Work\n\n### 🤖 Hand Gesture Recognition\nA real-time computer vision project that detects hand landmarks and recognizes hand gestures using a webcam.\n\n- Real-time hand tracking and landmark detection\n- Gesture recognition and webcam integration\n- **Stack:** Python, OpenCV, MediaPipe\n- [View repository](https://github.com/SayemSamir/HandGestureRecongnition)\n\n### 🚢 Titanic Survival Prediction\nA beginner-friendly machine-learning project based on the Kaggle Titanic competition. Work includes data preprocessing, missing-value handling, categorical encoding, model training and evaluation. My first Kaggle submission score was **0.76315**.\n\n- **Stack:** Python, Pandas, NumPy, Scikit-learn\n- [Kaggle competition](https://www.kaggle.com/competitions/titanic)\n\n### 🌐 Personal Portfolio\nA portfolio website to showcase projects, skills, education and my development journey.\n\n- [Portfolio](https://codomax-portfolio.ai.studio)\n\n## 🏆 Achievements & Activities\n\n- 🥉 3rd Runner-Up — BGCTUB Central IT Fest Programming Contest\n- 🏆 Completed my first Kaggle Titanic competition submission\n- 🤖 Built a real-time Hand Gesture Recognition project\n- 💻 Developed web and software projects\n- 📚 Continuously learning AI/ML and Data Science\n\n## 🎯 Goals\n\n- Build a strong foundation in Machine Learning and Deep Learning\n- Improve Data Science and problem-solving skills\n- Start contributing to AI/ML research\n- Read and understand research papers\n- Build useful real-world projects\n- Contribute to open-source projects\n- Learn cloud deployment and modern software engineering\n\n## 💡 What I Enjoy Working On\n\nArtificial Intelligence · Machine Learning · Data Science · Computer Vision · Web Development · Software Engineering · Research · Open Source · Problem Solving\n\n## 🤝 Open to Collaborate On\n\nAI/ML projects, Data Science, Computer Vision, web applications, open-source software, research projects and useful technology solutions.\n\n## 📬 More Links\n\n- 📧 Email: [sayemuddinsamir00@gmail.com](mailto:sayemuddinsamir00@gmail.com)\n- 💼 LinkedIn: [gazi-sayem-uddin-samir](https://www.linkedin.com/in/gazi-sayem-uddin-samir)\n- 📸 Instagram: [@sayem_tawheed](https://www.instagram.com/sayem_tawheed)\n- 📘 Facebook: [mdsayem197](https://www.facebook.com/mdsayem197)\n- 🌐 Portfolio: [Codomax Portfolio](https://codomax-portfolio.ai.studio)\n\n<p align=\"center\"><b>⭐ Keep Learning · Keep Building · Keep Growing ⭐</b><br/><i>Learning today. Building tomorrow. Creating impact.</i></p>\n"
+}
